@@ -1,11 +1,11 @@
 该项目定义了多种实用工具, 其中包括:
 * Banner
 
-  * 展示横幅
+  * [展示横幅](https://github.com/git8023/Javascript-plugins/wiki/Banner)
 
     静态横幅展示, 支持自动切换
 
-  * 可缩放/滑动横幅
+  * [可缩放/滑动横幅](https://github.com/git8023/Javascript-plugins/wiki/IScrollBanner)
 
     静态横幅展示, 支持缩放功能
 
@@ -15,7 +15,7 @@
 
     可以实现简单的上拉加载更多/下拉刷新
 
-* jQuery表单
+* [jQuery表单](https://github.com/git8023/Javascript-plugins/wiki/Form)
 
   使用最少的操作得到最多的功能: 表单校验, 表单数据获取, 表单回填
 

@@ -36,6 +36,7 @@
   --- | --- | --- | ---
   registerEvents | 参考事件说明 | {IScrollBanner} | 事件注册
   init | srcArr{Array} - 图片路径 | {IScrollBanner} | 初始化
+  initByContainer | $ctnr{jQuery} - 图片容器<br>filter{Function} - 过滤器 | {IScrollBanner} | 通过控件初始化, 会查询容器中所有图片控件
   destroy | -/- | -/- | 释放资源
 
   * 事件说明

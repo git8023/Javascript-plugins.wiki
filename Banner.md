@@ -92,3 +92,13 @@
     .play();
   });
   ```
+
+  * 事件说明
+
+ 事件名 |  参数 | 返回值 | 说明
+ ------| ---- | ---- | ----
+ completed | -/- |  -/- | 初始化完成后
+ swapping | $current {jQuery} - 当前展示的项<br/>$next {jQuery} - 下一个要展示的项 | false - 停留在当前项 | 项切换前
+ swapped | $current {jQuery} - 当前展示的项 | -/- | 项切换完成后
+ pause | $current {jQuery} - 当前展示的项 | -/- | 鼠标悬停暂停时
+ play | -/- | -/- | 鼠标离开后

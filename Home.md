@@ -9,12 +9,8 @@
 
 * [典型布局:Layout](https://github.com/git8023/Javascript-plugins/wiki/Layout)经典的上下/左右布局
 
-* [侧边栏:Sidebar]()侧边栏可以在不刷新页面的情况下, 给予用户更多的功能. 在移动App中应用效果更佳
+* [侧边栏:Sidebar](https://github.com/git8023/Javascript-plugins/wiki/Sidebar)侧边栏可以在不刷新页面的情况下, 给予用户更多的功能. 在移动App中应用效果更佳
 
-* Datagrid(数据网格)
+* [数据网格:Datagrid](https://github.com/git8023/Javascript-plugins/wiki/Datagride)使用table控件实现数据网格/页脚等功能
 
-  使用table控件实现数据网格/页脚等功能
-
-* 异步加载管理
-
-  针对单页面系统, 管理浏览器前进/后退
+* [异步加载管理:AjaxHistory](https://github.com/git8023/Javascript-plugins/wiki/AjaxHistory)针对单页面系统, 管理浏览器前进/后退

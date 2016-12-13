@@ -1,4 +1,4 @@
-该项目定义了多种实用工具, 其中包括:
+# 该项目定义了多种实用工具, 其中包括:
 * Banner
   * [展示横幅:Banner](https://github.com/git8023/Javascript-plugins/wiki/Banner)静态横幅展示, 支持自动切换
   * [可缩放/滑动横幅:IScrollBanner](https://github.com/git8023/Javascript-plugins/wiki/IScrollBanner)静态横幅展示, 支持缩放功能
@@ -14,3 +14,7 @@
 * [数据网格:Datagrid](https://github.com/git8023/Javascript-plugins/wiki/Datagride)使用table控件实现数据网格/页脚等功能
 
 * [异步加载管理:AjaxHistory](https://github.com/git8023/Javascript-plugins/wiki/AjaxHistory)针对单页面系统, 管理浏览器前进/后退
+
+# 在使用以上工具时需要引入下列依赖
+  * jQuery[1.8+]
+  * Utils.js(本项目)

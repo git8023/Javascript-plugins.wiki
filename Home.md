@@ -13,8 +13,13 @@
 
 * [数据网格:Datagrid](https://github.com/git8023/Javascript-plugins/wiki/Datagride)使用table控件实现数据网格/页脚等功能
 
-* [异步加载管理:AjaxHistory](https://github.com/git8023/Javascript-plugins/wiki/AjaxHistory)针对单页面系统, 管理浏览器前进/后退
+
 
 # 在使用以上工具时需要引入下列依赖
   * jQuery[1.8+]
   * Utils.js(本项目)
+
+# 通用工具
+  * [对象验证器:Validator](https://github.com/git8023/Javascript-plugins/wiki/Utils.Validator)
+  * [异步加载管理:AjaxHistory](https://github.com/git8023/Javascript-plugins/wiki/Utils.AjaxHistory)针对单页面系统, 管理浏览器前进/后退
+  * [通用工具:Utils](https://github.com/git8023/Javascript-plugins/wiki/Utils)

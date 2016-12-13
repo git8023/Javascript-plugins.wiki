@@ -7,13 +7,9 @@
 
 * [jQuery表单:Form](https://github.com/git8023/Javascript-plugins/wiki/Form)使用最少的操作得到最多的功能: 表单校验, 表单数据获取, 表单回填
 
-* 典型布局
+* [典型布局:Layout](https://github.com/git8023/Javascript-plugins/wiki/Layout)经典的上下/左右布局
 
-  经典的上下/左右布局
-
-* Sidebar(侧边栏)
-
-  侧边栏可以在不刷新页面的情况下, 给予用户更多的功能. 在移动App中应用效果更佳
+* [侧边栏:Sidebar]()侧边栏可以在不刷新页面的情况下, 给予用户更多的功能. 在移动App中应用效果更佳
 
 * Datagrid(数据网格)
 

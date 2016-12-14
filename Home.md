@@ -14,7 +14,7 @@
 
 * [jQuery表单:Form](https://github.com/git8023/Javascript-plugins/wiki/Form)
 
-  使用最少的操作得到最多的功能: 表单校验, 表单数据获取, 表单回填
+  使用最少的操作得到最多的功能: 表单校验, 表单数据获取, 表单回填; 仅用于标准表单控件:`input`, 'select', 'textarea', 且必须为表单控件指定`name`属性; 非标准表单控件应使用辅助工具([FormUtils](https://github.com/git8023/Javascript-plugins/wiki/Utils.FormUtils))
 
 * [典型布局:Layout](https://github.com/git8023/Javascript-plugins/wiki/Layout)
 

@@ -41,3 +41,7 @@
     针对单页面系统, 管理浏览器前进/后退
 
   * [通用工具:Utils](https://github.com/git8023/Javascript-plugins/wiki/Utils)
+
+  * [表单工具:FormUtils](https://github.com/git8023/Javascript-plugins/wiki/Utils.FormUtils)
+
+    非标准表单数据回填, 作为[Form](https://github.com/git8023/Javascript-plugins/wiki/Form)的插件补充工具

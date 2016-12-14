@@ -56,4 +56,6 @@
 
     提供控制台日志输出
 
-  
+  * [异步请求简单封装:AjaxUtil](https://github.com/git8023/Javascript-plugins/wiki/Utils.AjaxUtil)
+
+    提供一部请求统一前置处理

@@ -14,7 +14,7 @@
 
 * [jQuery表单:Form](https://github.com/git8023/Javascript-plugins/wiki/Form)
 
-  使用最少的操作得到最多的功能: 表单校验, 表单数据获取, 表单回填; 仅用于标准表单控件:`input`, 'select', 'textarea', 且必须为表单控件指定`name`属性; 非标准表单控件应使用辅助工具([FormUtils](https://github.com/git8023/Javascript-plugins/wiki/Utils.FormUtils))
+  使用最少的操作得到最多的功能: 表单校验, 表单数据获取, 表单回填; 仅用于标准表单控件:`input`, 'select', 'textarea', 且必须为表单控件指定`name`属性; 非标准表单控件应使用辅助工具[FormUtils](https://github.com/git8023/Javascript-plugins/wiki/Utils.FormUtils)
 
 * [典型布局:Layout](https://github.com/git8023/Javascript-plugins/wiki/Layout)
 
@@ -45,3 +45,15 @@
   * [表单工具:FormUtils](https://github.com/git8023/Javascript-plugins/wiki/Utils.FormUtils)
 
     非标准表单数据回填, 作为[Form](https://github.com/git8023/Javascript-plugins/wiki/Form)的插件补充工具
+
+  * [数组工具](https://github.com/git8023/Javascript-plugins/wiki/Utils.ArrayUtils)
+
+    作为原生`Array`对象扩展工具集
+
+  * [jQuery工具:$Utils](https://github.com/git8023/Javascript-plugins/wiki/Utils.$Utils)
+
+  * [简单日志工具:Logger](https://github.com/git8023/Javascript-plugins/wiki/Utils.Logger)
+
+    提供控制台日志输出
+
+  

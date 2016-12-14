@@ -13,3 +13,4 @@
   copyProperties | dest {Object} - 接受对象<br>src {Object} - 来源对象<br>fn {Function} - 拷贝前置处理器 | -/- | 属性拷贝
   uniqueDelegate | ctxt {jQuery} - 被委托对象<br>selector {String} - 选择器<br>events {String} - 事件名, 多个事件使用空格分割  <br>fn {Function} - 事件处理器 | {jQuery} - 被委托对象 | 注册jQuery唯一委托事件
   queryParams | -/- | URL查询参数对象 | 获取查询参数
+  queue | fn {Function} - 执行函数<br>time {Number} - 超时时长<br> loop {Boolean} - true:setInterval,false-setTimeout | 列队执行
